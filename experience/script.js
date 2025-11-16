@@ -63,7 +63,7 @@ document.onkeydown = function (e) {
 
 document.addEventListener("visibilitychange", function () {
   if (document.visibilityState === "visible") {
-    document.title = "Experience | Portfolio Pham Van Viet";
+    document.title = "Experience | Portfolio Truong Tuan Hai";
     // $("#favicon").attr("href","/assets/images/favicon.png");
   } else {
     document.title = "Come Back To Portfolio";
